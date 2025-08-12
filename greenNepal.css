@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+.con {
+  width: 1080px;
+  margin: auto;
+}
+.flex {
+  display: flex;
+}
+.jc {
+  justify-content: space-between;
+}
+.ai {
+  align-items: center;
+}
+.gap {
+  gap: 20px;
+}
+.top {
+  background: #044404;
+  color: #fff;
+}
+
+.p {
+  padding: 10px 0;
+}
+header {
+  background: #247c04;
+  color: #fff;
+  padding: 10px 0;
+}
+header a {
+  color: white;
+}
+
+.logo {
+  width: 25px;
+  /* height: 30px; */
+  height: auto;
+  background: #fff;
+}
+
+.banner {
+  background: linear-gradient(#044404, green);
+  padding: 30px 0;
+}
+.w {
+  width: 100%;
+}
+.banner img {
+  height: 450px;
+}
+.left {
+  width: 70%;
+}
+.right {
+  width: 30%;
+  box-shadow: 0px 0px 3px 4px #000;
+}
+.g {
+  background: #044404;
+  color: #fff;
+  padding: 20px;
+}
+.search {
+  margin: 20px 0;
+}
+
+.search input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+.feature {
+  background: #d9e5d4;
+  padding: 30px 0px;
+}
+.fleft {
+  width: 40%;
+}
+.fright {
+  width: 60%;
+}
+.fsub {
+  background: #89c773;
+  padding: 30px;
+}
+.fsub h4 {
+  padding: 20px 0;
+  border-bottom: 1px solid #247c04;
+}
+footer {
+  background: #247c04;
+  padding: 40px 0;
+  color: #fff;
+}
+footer h4 {
+  padding: 0 0 20px 0;
+}
